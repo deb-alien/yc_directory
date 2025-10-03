@@ -8,14 +8,9 @@
 		"start": "next start",
 		"lint": "eslint"
 	},
-	"packageManager": "npm@11.4.2",
-	"overrides": {
-		"next": "$next",
-		"react": "$react",
-		"react-dom": "$next"
-	},
 	"dependencies": {
 		"next": "15.5.4",
+		"next-auth": "^5.0.0-beta.29",
 		"react": "19.1.0",
 		"react-dom": "19.1.0"
 	},
